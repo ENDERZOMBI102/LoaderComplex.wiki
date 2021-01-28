@@ -9,7 +9,7 @@ the "recent" version includes every version starting from 1.12.2
 | [Fabric](https://fabricmc.net) | 1.12.2 | WIP support | java |
 | [Fabric](https://fabricmc.net) | 1.16.4 | not yet | java |
 | [Bukkit](dev.bukkit.org) | recent | WIP support | java |
-| [Spigot](https://spigotmc.org) | recent | WIP support | java |
+| [Spigot](https://spigotmc.org) | 1.12.2 | WIP support | java |
 | [Paper](https://papermc.io) | recent | WIP support | java |
 | [Sponge](https://www.spongepowered.org/) | recent | WIP support | java |
 | [LiteLoader](https://liteloader.com) | 1.12.2 | not yet | java |
