@@ -26,7 +26,7 @@ dependencies {
 ```
 `lc_version` is defined in the `gradle.properties`
 
-Next on, we need a class that implements the `Addon` interface
+Next on, we need a class that implements the `Addon` interface<br>
 `src/main/java/org/example/ExampleAddon.java`
 ```java
 import com.enderzombi102.loadercomplex.api.Addon;
