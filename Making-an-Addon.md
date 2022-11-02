@@ -1,6 +1,3 @@
-#### NOTE: This page is under construction
-
-
 Addons are an important part of LC, As an abstraction layer it is capable of loading external jars like a modloader, in this page, i'll show you how to create a simple addon.
 
 Lets start by adding LC as a dependency to our gradle project
@@ -36,37 +33,31 @@ tasks.withType<Jar> {
 Next on, we need a class that implements the `Addon` interface<br>
 `src/main/java/org/example/ExampleAddon.java`
 ```java
-import com.enderzombi102.loadercomplex.api.Addon;
-import com.enderzombi102.loadercomplex.api.Loader;
-
-import java.util.HashMap;
-
-
 public class ExampleAddon implements Addon {
-	public void init(Loader loader) {
+	public void init( @NotNull Loader loader ) {
 		var logger = loader.getLogger("example-addon");
 		logger.info("We did it bois, we got loaded!");
 	}
 
 	@Override
-	public String getAuthors() {
+	public @NotNull String getAuthors() {
 		return "ExampleDude";
 	}
 
 	@Override
-	public String getName() {
+	public @NotNull String getName() {
 		return "Example Addon";
 	}
 
 	@Override
-	public Map<String, String> getLinks() {
+	public @NotNull Map<String, String> getLinks() {
 		new HashMap<String, String>() {{
 			put( "repo", "https://github.com/ExampleDude/ExampleAddon" );
 		}};
 	}
 
 	@Override
-	public String getDescription() {
+	public @NotNull String getDescription() {
 		return "An epic example addon!";
 	}
 } 
