@@ -29,4 +29,4 @@ Not really sure what to write here in the home page, so have a lot of badges<br/
 [ ![](https://github.com/intergrav/devins-badges/blob/v2/assets/cozy/requires/quilted-fabric-api_64h.png?raw=true) ](https://github.com/QuiltMC/quilted-fabric-api)
 [ ![](https://github.com/intergrav/devins-badges/blob/v2/assets/cozy/requires/fabric-api_64h.png?raw=true) ](https://github.com/FabricMC/fabric)
 
-
+Badges from the amazing [intergrav/devins-badges/](https://github.com/intergrav/devins-badges/tree/v2) repo
