@@ -5,43 +5,36 @@ Addons are an important part of LC, As an abstraction layer it is capable of loa
 
 Lets start by adding LC as a dependency to our gradle project
 
-`build.gradle`
-```groovy
+`build.gradle.kts`
+```kotlin
 plugins {
-    id 'java'
+    java
 }
 
-group 'org.example'
-version '1.0.0'
-
 repositories {
-    maven { url 'https://repsy.io/mvn/enderzombi102/mc' }
-	maven { url 'https://libraries.minecraft.net' }
-	mavenCentral()
+    mavenCentral()
+    maven( url="https://libraries.minecraft.net" )
 }
 
 dependencies {
-	// utilities
-	implementation "org.jetbrains:annotations:$annotations_version"
+    // utilities
+    implementation( "org.jetbrains:annotations:23.0.0" )
+
     // LC API
-    compileOnly "com.enderzombi102:LoaderComplex-api:$lc_version"
+    compileOnly( "com.enderzombi102:loadercomplex-api:0.2.0" )
 }
 
-jar {
-	manifest {
-		attributes(
-            'LoaderComplex-AddonId': 'example-addon',
-            'LoaderComplex-Version': version,
-            'LoaderComplex-Main': 'org.example.ExampleAddon'
-		)
-	}
+tasks.withType<Jar> {
+    manifest.attributes(
+        "LoaderComplex-AddonId" to "example-addon",
+        "LoaderComplex-Version" to archiveVersion.get(),
+        "LoaderComplex-Main" to "org.example.ExampleAddon"
+    )
 }
 ```
-`lc_version` is defined in the `gradle.properties`
 
 Next on, we need a class that implements the `Addon` interface<br>
 `src/main/java/org/example/ExampleAddon.java`
-
 ```java
 import com.enderzombi102.loadercomplex.api.Addon;
 import com.enderzombi102.loadercomplex.api.Loader;
