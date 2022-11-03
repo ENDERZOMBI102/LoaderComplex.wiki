@@ -11,6 +11,7 @@ plugins {
 repositories {
     mavenCentral()
     maven( url="https://libraries.minecraft.net" )
+    maven( url="https://repsy.io/mvn/enderzombi102/mc" )
 }
 
 dependencies {
