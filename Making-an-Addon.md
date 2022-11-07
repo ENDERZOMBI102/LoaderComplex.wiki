@@ -52,7 +52,7 @@ public class ExampleAddon implements Addon {
 
 	@Override
 	public @NotNull Map<String, String> getLinks() {
-		new HashMap<String, String>() {{
+		return new HashMap<>() {{
 			put( "repo", "https://github.com/ExampleDude/ExampleAddon" );
 		}};
 	}
