@@ -23,6 +23,7 @@ dependencies {
 }
 
 tasks.withType<Jar> {
+    archiveExtension.set(".lc.jar")
     manifest.attributes(
         "LoaderComplex-AddonId" to "example-addon",
         "LoaderComplex-Version" to archiveVersion.get(),
